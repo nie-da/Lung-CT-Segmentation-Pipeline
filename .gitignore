@@ -2,16 +2,13 @@
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
+*.ipynb
 
-# Data (Too large for GitHub)
+# Data
 dataset/
 processed_data/
 logs/
-
-# Environment
-.env
-.venv/
-env/
+gap_log.json
 
 # OS
 .DS_Store
