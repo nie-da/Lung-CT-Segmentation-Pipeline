@@ -38,7 +38,7 @@ class Lung_Dataset(Dataset):
         slices=np.stack([vol[i-1],vol[i],vol[i+1]],axis=0)
         clip_slices=np.clip(slices, self.min_hu, self.max_hu)
         normalize_slices = (clip_slices - self.min_hu) / (self.max_hu - self.min_hu)
-        mask_slice=mask[i][None, ...].copy()
+        mask_slice=mask[i].copy()
 
         image_tensor = torch.from_numpy(normalize_slices).float()
         mask_tensor = torch.from_numpy(mask_slice).float()
